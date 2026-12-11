@@ -1,0 +1,183 @@
+raw_label,y,n,cls
+1111 Shooting by other person-intentional,7,1,OTHER
+"1113 Hitting, kicking, beating, shoving",7,5,OTHER
+1211 Shooting by other person-unintentional,7,1,OTHER
+1213 Injured by physical contact during horseplay,7,1,OTHER
+1221 Self-inflicted shooting-unintentional,7,2,OTHER
+"1310 Bites and stings, unspecified",7,6,OTHER
+1311 Stings and venomous bites,7,9,OTHER
+"1313 Other animal bites, nonvenomous",7,6,OTHER
+1324 Gored or rammed by animal,7,1,OTHER
+"20 Transportation incident, unspecified",6,2,TRANSPORT
+2312 Animal transportation collision in nonroadway area,6,1,TRANSPORT
+"240 Pedestrian vehicular incident, unspecified",6,2,TRANSPORT
+"2410 Pedestrian struck by vehicle in work zone, unspeci",6,2,TRANSPORT
+2412 Pedestrian struck by forward-moving vehicle in wor,6,1,TRANSPORT
+2422 Pedestrian struck by forward-moving vehicle in roa,6,1,TRANSPORT
+"2430 Pedestrian struck by vehicle on side of road, unsp",6,3,TRANSPORT
+2431 Pedestrian struck by vehicle propelled by another ,6,1,TRANSPORT
+2432 Pedestrian struck by forward-moving vehicle on sid,6,1,TRANSPORT
+"2440 Pedestrian struck by vehicle in nonroadway area, u",6,17,TRANSPORT
+2442 Pedestrian struck by forward-moving vehicle in non,6,8,TRANSPORT
+2443 Pedestrian struck by vehicle backing up in nonroad,6,19,TRANSPORT
+"2449 Pedestrian struck by vehicle in nonroadway area, n",6,2,TRANSPORT
+"249 Pedestrian vehicular incident, n.e.c.",6,9,TRANSPORT
+2521 Collision between water vehicles,6,1,TRANSPORT
+2522 Collision between water vehicle and object,6,2,TRANSPORT
+257 Machinery or equipment incident on water vehicle,6,1,TRANSPORT
+258 Fall on water vehicle,6,2,TRANSPORT
+2614 Roadway collision-moving and standing vehicle in r,6,1,TRANSPORT
+"2631 Jack-knifed or overturned, roadway",6,9,TRANSPORT
+2632 Ran off roadway,6,2,TRANSPORT
+"2710 Nonroadway collision with other vehicle, unspecifi",6,2,TRANSPORT
+"2713 Collision between a moving and standing vehicle, n",6,1,TRANSPORT
+2720 Nonroadway collision with object other than vehicl,6,1,TRANSPORT
+2721 Part of occupant s body caught between vehicle and,6,1,TRANSPORT
+2729 Nonroadway collision with object other than vehicl,6,6,TRANSPORT
+"2730 Nonroadway noncollision incident, unspecified",6,1,TRANSPORT
+"2731 Jack-knifed or overturned, nonroadway",6,17,TRANSPORT
+"2732 Ran off driving surface, nonroadway",6,2,TRANSPORT
+"2733 Struck by shifting load during transport, nonroadw",6,1,TRANSPORT
+2735 Fall or jump from and struck by another vehicle in,6,1,TRANSPORT
+"2736 Fall or jump from vehicle in normal operation, non",6,7,TRANSPORT
+"2738 Struck bump, hole, rough terrain on driving surfac",6,2,TRANSPORT
+"2739 Nonroadway noncollision incident, n.e.c.",6,4,TRANSPORT
+"30 Fire or explosion, unspecified",1,1,FIRE_EXPLOSION
+"310 Fire, unspecified",1,24,FIRE_EXPLOSION
+312 Other structural fire without collapse,1,1,FIRE_EXPLOSION
+313 Vehicle or machinery fire,1,32,FIRE_EXPLOSION
+314 Ignition of clothing from controlled heat source,1,3,FIRE_EXPLOSION
+315 Small-scale (limited) fire,1,1,FIRE_EXPLOSION
+316 Forest or brush fire,1,2,FIRE_EXPLOSION
+"317 Ignition of vapors, gases, or liquids",1,90,FIRE_EXPLOSION
+"319 Nonstructural fire, n.e.c.",1,4,FIRE_EXPLOSION
+"320 Explosion, unspecified",1,13,FIRE_EXPLOSION
+"322 Explosion of nonpressurized vapors, gases, or liqu",1,9,FIRE_EXPLOSION
+"323 Explosion of pressure vessel, piping, or tire",1,15,FIRE_EXPLOSION
+324 Demolition or blasting explosion,1,2,FIRE_EXPLOSION
+"329 Explosion, n.e.c.",1,11,FIRE_EXPLOSION
+"40 Fall, slip, trip, unspecified",5,27,FALL_SLIP_TRIP
+"4110 Slip without fall, unspecified",5,3,FALL_SLIP_TRIP
+4111 Slip on substance without fall,5,2,FALL_SLIP_TRIP
+4112 Slip on vehicle without fall-nontransport,5,1,FALL_SLIP_TRIP
+"4119 Slip without fall, n.e.c.",5,2,FALL_SLIP_TRIP
+4121 Trip from stepping into a hole without fall,5,1,FALL_SLIP_TRIP
+"420 Fall on same level, unspecified",5,13,FALL_SLIP_TRIP
+"4210 Fall on same level due to tripping, unspecified",5,12,FALL_SLIP_TRIP
+"4211 Fall on same level while climbing stairs, steps, o",5,3,FALL_SLIP_TRIP
+4212 Fall on same level due to tripping on uneven surfa,5,8,FALL_SLIP_TRIP
+4213 Fall on same level due to tripping over an object,5,23,FALL_SLIP_TRIP
+4214 Fall on same level due to tripping over self,5,7,FALL_SLIP_TRIP
+422 Fall on same level due to slipping,5,67,FALL_SLIP_TRIP
+"424 Fall onto or against object on same level, n.e.c.",5,9,FALL_SLIP_TRIP
+"429 Fall on same level, n.e.c.",5,36,FALL_SLIP_TRIP
+"430 Fall to lower level, unspecified",5,8,FALL_SLIP_TRIP
+"4310 Fall from collapsing structure or equipment, unspe",5,11,FALL_SLIP_TRIP
+4311 Fall from collapsing structure or equipment less t,5,3,FALL_SLIP_TRIP
+4312 Fall from collapsing structure or equipment 6 to 1,5,2,FALL_SLIP_TRIP
+4313 Fall from collapsing structure or equipment 11 to ,5,5,FALL_SLIP_TRIP
+4314 Fall from collapsing structure or equipment 16 to ,5,4,FALL_SLIP_TRIP
+4315 Fall from collapsing structure or equipment 21 to ,5,2,FALL_SLIP_TRIP
+4316 Fall from collapsing structure or equipment 26 to ,5,1,FALL_SLIP_TRIP
+4317 Fall from collapsing structure or equipment more t,5,2,FALL_SLIP_TRIP
+"4320 Fall through surface or existing opening, unspecif",5,11,FALL_SLIP_TRIP
+4321 Fall through surface or existing opening less than,5,5,FALL_SLIP_TRIP
+4322 Fall through surface or existing opening 6 to 10 f,5,8,FALL_SLIP_TRIP
+4323 Fall through surface or existing opening 11 to 15 ,5,4,FALL_SLIP_TRIP
+4325 Fall through surface or existing opening 21 to 25 ,5,2,FALL_SLIP_TRIP
+4326 Fall through surface or existing opening 26 to 30 ,5,2,FALL_SLIP_TRIP
+4327 Fall through surface or existing opening more than,5,1,FALL_SLIP_TRIP
+"4330 Other fall to lower level, unspecified",5,164,FALL_SLIP_TRIP
+4331 Other fall to lower level less than 6 feet,5,91,FALL_SLIP_TRIP
+4332 Other fall to lower level 6 to 10 feet,5,47,FALL_SLIP_TRIP
+4333 Other fall to lower level 11 to 15 feet,5,28,FALL_SLIP_TRIP
+4334 Other fall to lower level 16 to 20 feet,5,17,FALL_SLIP_TRIP
+4335 Other fall to lower level 21 to 25 feet,5,6,FALL_SLIP_TRIP
+4336 Other fall to lower level 26 to 30 feet,5,6,FALL_SLIP_TRIP
+4337 Other fall to lower level more than 30 feet,5,5,FALL_SLIP_TRIP
+"4410 Jump from collapsing structure or equipment, unspe",5,1,FALL_SLIP_TRIP
+4411 Jump from collapsing structure or equipment less t,5,1,FALL_SLIP_TRIP
+"4420 Other jump to lower level, unspecified",5,5,FALL_SLIP_TRIP
+4421 Other jump to lower level less than 6 feet,5,3,FALL_SLIP_TRIP
+4422 Other jump to lower level 6 to 10 feet,5,2,FALL_SLIP_TRIP
+45 Fall or jump curtailed by personal fall arrest sys,5,8,FALL_SLIP_TRIP
+"49 Fall, slip, trip, n.e.c.",5,1,FALL_SLIP_TRIP
+"50 Exposure to harmful substances or environments, un",7,3,OTHER
+"510 Exposure to electricity, unspecified",0,1,ELECTRIC_EXPOSURE
+"5110 Direct exposure to electricity, unspecified",0,92,ELECTRIC_EXPOSURE
+"5111 Direct exposure to electricity, 220 volts or less",0,6,ELECTRIC_EXPOSURE
+"5112 Direct exposure to electricity, greater than 220 v",0,117,ELECTRIC_EXPOSURE
+"5120 Indirect exposure to electricity, unspecified",0,12,ELECTRIC_EXPOSURE
+"5121 Indirect exposure to electricity, 220 volts or les",0,1,ELECTRIC_EXPOSURE
+"5122 Indirect exposure to electricity, greater than 220",0,27,ELECTRIC_EXPOSURE
+531 Exposure to environmental heat,2,100,THERMAL_CHEM_EXPOSURE
+533 Contact with hot objects or substances,2,52,THERMAL_CHEM_EXPOSURE
+534 Contact with cold objects or substances,2,2,THERMAL_CHEM_EXPOSURE
+"550 Exposure to other harmful substances, unspecified",2,4,THERMAL_CHEM_EXPOSURE
+"5520 Inhalation of harmful substance, unspecified",2,1,THERMAL_CHEM_EXPOSURE
+5521 Inhalation of harmful substance-single episode,2,18,THERMAL_CHEM_EXPOSURE
+553 Ingestion of harmful substance,2,3,THERMAL_CHEM_EXPOSURE
+"5544 Exposure through intact skin, eyes, or other expos",2,24,THERMAL_CHEM_EXPOSURE
+"60 Contact with objects and equipment, unspecified",7,69,OTHER
+"620 Struck by object or equipment, unspecified",4,89,STRUCK_BY
+"6210 Struck by powered vehicle-nontransport, unspecifie",4,4,STRUCK_BY
+6211 Caught between rolling powered vehicle and other o,4,5,STRUCK_BY
+6212 Struck or run over by rolling powered vehicle,4,10,STRUCK_BY
+6213 Struck by swinging part of powered vehicle,4,24,STRUCK_BY
+6214 Struck by falling part of powered vehicle still at,4,4,STRUCK_BY
+6216 Struck by other falling powered vehicle,4,3,STRUCK_BY
+"6219 Struck by powered vehicle-nontransport, n.e.c.",4,2,STRUCK_BY
+6220 Struck by rolling object or equipment-other than p,4,4,STRUCK_BY
+6221 Struck by rolling object or equipment being pushed,4,6,STRUCK_BY
+6223 Struck by object or equipment rolling freely,4,18,STRUCK_BY
+6229 Struck by rolling object or equipment-other than p,4,1,STRUCK_BY
+"6230 Struck by falling object or equipment, unspecified",4,87,STRUCK_BY
+6231 Struck by object or equipment dropped by injured w,4,15,STRUCK_BY
+6232 Struck by object or equipment dropped by other per,4,6,STRUCK_BY
+6233 Struck by object falling from vehicle or machinery,4,126,STRUCK_BY
+"6239 Struck by falling object or equipment, n.e.c.",4,79,STRUCK_BY
+"6240 Struck by discharged or flying object, unspecified",4,5,STRUCK_BY
+"6241 Struck by dislodged flying object, particle",4,115,STRUCK_BY
+6242 Struck by discharged object or substance,4,95,STRUCK_BY
+"6249 Struck by discharged or flying object, n.e.c.",4,1,STRUCK_BY
+"6250 Injured by handheld object or equipment, unspecifi",4,4,STRUCK_BY
+6251 Injured by object breaking in hand,4,3,STRUCK_BY
+6252 Injured by slipping or swinging object held by inj,4,78,STRUCK_BY
+6253 Injured by slipping or swinging object held by oth,4,6,STRUCK_BY
+"6259 Injured by handheld object or equipment, n.e.c.",4,5,STRUCK_BY
+"6260 Struck by swinging or slipping object, other than ",4,1,STRUCK_BY
+6261 Struck by or caught in swinging door or gate,4,13,STRUCK_BY
+"6269 Struck by swinging or slipping object, other than ",4,66,STRUCK_BY
+"629 Struck by object or equipment, n.e.c.",4,3,STRUCK_BY
+"630 Struck against object or equipment, unspecified",7,3,OTHER
+6311 Struck against moving part of machinery or equipme,7,6,OTHER
+6312 Struck against object or equipment while moving it,7,1,OTHER
+"6329 Struck against stationary object or equipment, n.e",7,9,OTHER
+"640 Caught in or compressed by equipment or objects, u",3,186,CAUGHT_COMPRESSED
+"6410 Caught in running equipment or machinery, unspecif",3,30,CAUGHT_COMPRESSED
+6411 Caught in running equipment or machinery during ma,3,67,CAUGHT_COMPRESSED
+6412 Caught in running equipment or machinery during re,3,150,CAUGHT_COMPRESSED
+"6419 Caught in running equipment or machinery, n.e.c.",3,17,CAUGHT_COMPRESSED
+642 Compressed or pinched by shifting objects or equip,3,329,CAUGHT_COMPRESSED
+643 Compressed or pinched between two stationary objec,3,1,CAUGHT_COMPRESSED
+644 Entangled in other object or equipment,3,16,CAUGHT_COMPRESSED
+"649 Caught in or compressed by equipment or objects, n",3,3,CAUGHT_COMPRESSED
+651 Excavation or trenching cave-in,7,3,OTHER
+"655 Struck, caught, or crushed in other collapsing str",7,3,OTHER
+656 Engulfment in other collapsing material,7,1,OTHER
+"69 Contact with objects and equipment, n.e.c.",7,1,OTHER
+"70 Overexertion and bodily reaction, unspecified",7,3,OTHER
+"710 Overexertion involving outside sources, unspecifie",7,2,OTHER
+7111 Overexertion in lifting-single episode,7,1,OTHER
+"7120 Overexertion in pushing, pulling, or turning, unsp",7,1,OTHER
+"7121 Overexertion in pushing, pulling, or turning-singl",7,7,OTHER
+"7131 Overexertion in holding, carrying, or wielding-sin",7,1,OTHER
+718 Multiple types of overexertion involving outside s,7,1,OTHER
+"719 Overexertion involving outside sources, n.e.c.",7,1,OTHER
+"7311 Bending, crawling, reaching, twisting-single episo",7,2,OTHER
+7313 Climbing or stepping up or down-single episode,7,1,OTHER
+"7322 Kneeling, kneeling down-repetitive or prolonged",7,1,OTHER
+"7371 Boarding, alighting-excluding slip, trip, fall-sin",7,1,OTHER
+"7399 Other exertions or bodily reactions, n.e.c.",7,1,OTHER
+"79 Overexertion and bodily reaction and exertion, n.e",7,1,OTHER
+9999 Nonclassifiable,7,17,OTHER

@@ -1,0 +1,7 @@
+key,model,what,params,quant,threads,n_calls,latency_median_s,latency_mean_s,latency_p90_s,latency_min_s,latency_max_s,input_tokens_mean,output_tokens_mean
+tev1_s1q,Tev1-4B 单主问,tev1:latest，/v1/systemone，仅 1 个 8 分类主问,4.3B,Q8_0,Ollama 默认,31,52.05,52.85290322580645,55.93,50.08,59.36,513.1290322580645,0.0
+qzslp,Qwen3.5-4B zslp,qwen3.5:4b，/api/chat，logprobs top-20，num_predict=1,4.7B,Q4,Ollama 默认,31,20.72,20.916451612903224,22.13,18.97,24.36,471.1290322580645,1.0
+qzsp,Qwen3.5-4B zsp,qwen3.5:4b，/api/chat，think=False，num_predict=160，JSON 概率,4.7B,Q4,Ollama 默认,31,32.54,29.907096774193544,34.19,21.64,36.71,490.1290322580645,53.38709677419355
+qzsf,Qwen3.5-4B zsf,qwen3.5:4b，/api/chat，think=False，num_predict=8,4.7B,Q4,Ollama 默认,31,20.38,20.31322580645161,21.3,18.63,22.58,459.1290322580645,3.032258064516129
+tfidf,TF-IDF+LR (n=151),sklearn 稀疏逻辑回归（词 + 字符 n-gram）,-,-,单线程,28,0.00303804874420166,0.0031030007771083285,0.003422403335571289,0.002541780471801758,0.004107236862182617,,
+minilm,MiniLM+LR (n=151),all-MiniLM-L6-v2 冻结编码 + 逻辑回归,22M,fp32,单线程,28,0.061884284019470215,0.06522818974086217,0.08447556495666504,0.03505086898803711,0.1258692741394043,,

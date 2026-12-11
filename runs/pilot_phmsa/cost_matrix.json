@@ -1,0 +1,127 @@
+{
+  "classes": [
+    "EXCAVATION DAMAGE",
+    "CORROSION FAILURE",
+    "MATERIAL FAILURE OF PIPE OR WELD",
+    "EQUIPMENT FAILURE",
+    "NATURAL FORCE DAMAGE",
+    "INCORRECT OPERATION",
+    "OTHER OUTSIDE FORCE DAMAGE",
+    "OTHER INCIDENT CAUSE"
+  ],
+  "integrity_threat_classes": [
+    "EXC",
+    "CORR",
+    "MAT"
+  ],
+  "cost": [
+    [
+      0.0,
+      0.5,
+      0.5,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    [
+      0.5,
+      0.0,
+      0.5,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    [
+      0.5,
+      0.5,
+      0.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "rationale": [
+    "漏判管道完整性威胁类（开挖/腐蚀/管材焊缝）为非威胁类 = 5：会错过必须的开挖复核与完整性检测",
+    "把非威胁类误判为威胁类 = 1：多一次不必要的检测",
+    "威胁类内部互判 = 0.5：仍会触发检测，只是处置方式不同",
+    "其余误判 = 1"
+  ],
+  "split": {
+    "test_year_from": 2022,
+    "n_test": 301,
+    "n_pool": 300,
+    "eligible_rows": 2061,
+    "raw_rows": 2085
+  },
+  "input": "narrative first 300 words, identical for every method",
+  "train_sizes": [
+    25,
+    50,
+    100,
+    200,
+    300
+  ],
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "gate": "Tev1-based method must beat the strongest text baseline with bootstrap CI excluding 0 at n<=100 on most seeds",
+  "registered_at": "2026-12-07 19:19:09"
+}

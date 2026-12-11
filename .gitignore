@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# Secrets and local keys
+.env
+.env.*
+*.key
+key.txt
+tabpfn.key
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+runs/checkpoints/
+minilm/
+setup/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
