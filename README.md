@@ -7,7 +7,7 @@ Minimal code and data package for a manuscript in preparation:
 Han Ding, Wandi Huang, Yuyang Wang, Zhiyi Xing  
 State Grid Suzhou Power Supply Company, Suzhou, Jiangsu, China
 
-**Status: the manuscript has not yet been submitted.** This repository is provided so that the code, split manifests, and per-report outputs can be inspected and reproduced. It will be linked from the manuscript's Data Availability statement at submission. Please cite the repository until the paper is published; the citation will be updated after publication.
+**Status:** This repository is provided so that the code, split manifests, and per-report outputs can be inspected and reproduced. It will be linked from the manuscript's Data Availability statement at submission. Please cite the repository until the paper is published; the citation will be updated after publication.
 
 ## Scope
 
